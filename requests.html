@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Requests | SkillSwap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Skill<span>Swap</span></h2>
+            <a href="dashboard.html" class="login-btn">Back to Dashboard</a>
+        </nav>
+    </header>
+
+    <section class="requests-section">
+        <div class="signup-box">
+
+            <h1>Skill Exchange Requests</h1>
+            <p>Manage your skill exchange requests here.</p>
+
+            <h3>My Requests</h3>
+            <div id="myRequests">
+                Loading requests...
+            </div>
+<h3>Received Requests</h3>
+
+<div id="receivedRequests">
+    Loading received requests...
+</div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

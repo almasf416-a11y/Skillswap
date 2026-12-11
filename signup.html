@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | SkillSwap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Skill<span>Swap</span></h2>
+            <a href="index.html" class="login-btn">Back to Home</a>
+        </nav>
+    </header>
+
+    <section class="signup-section">
+
+        <div class="signup-box">
+
+            <h1>Create Your Account</h1>
+
+            <p>Join SkillSwap and start exchanging skills!</p>
+
+            <form id="signupForm">
+
+                <label>Full Name</label>
+                <input type="text" id="fullName"
+                       placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="password"
+                       placeholder="Create a password" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                       placeholder="Confirm your password" required>
+
+                <label>Your Location</label>
+                <input type="text" id="location"
+                       placeholder="Enter your city" required>
+
+                <label>Skills You Can Teach</label>
+                <input type="text" id="teachSkills"
+                       placeholder="Example: Graphic Design">
+
+                <label>Skills You Want to Learn</label>
+                <input type="text" id="learnSkills"
+                       placeholder="Example: Web Development">
+
+                <button type="submit" class="signup-submit">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="login-text">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </div>
+
+    </section>
+
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

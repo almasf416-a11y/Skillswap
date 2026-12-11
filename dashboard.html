@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | SkillSwap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Skill<span>Swap</span></h2>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <section class="dashboard-section">
+        <div class="signup-box">
+            <h1>Welcome to SkillSwap!</h1>
+            <p>Your personal dashboard</p>
+<a href="explore.html" class="signup-submit">
+    Explore Skills
+</a>
+<a href="requests.html" class="signup-submit">
+    My Requests
+</a>
+            <h3>My Profile</h3>
+            <p id="userName">Loading name...</p>
+            <p id="userEmail">Loading email...</p>
+
+            <h3>Skills I Can Teach</h3>
+            <p id="teachSkills">Loading...</p>
+
+            <h3>Skills I Want to Learn</h3>
+            <p id="learnSkills">Loading...</p>
+            <h3>Edit My Profile</h3>
+
+<form id="editProfileForm">
+
+    <input
+        type="text"
+        id="editFullName"
+        placeholder="Enter your full name"
+        required
+    >
+
+    <input
+        type="text"
+        id="editLocation"
+        placeholder="Enter your location"
+        required
+    >
+
+    <textarea
+        id="editTeachSkills"
+        placeholder="Skills I can teach"
+        required
+    ></textarea>
+
+    <textarea
+        id="editLearnSkills"
+        placeholder="Skills I want to learn"
+        required
+    ></textarea>
+
+    <button type="submit">Update Profile</button>
+
+</form>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

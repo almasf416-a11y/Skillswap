@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SkillSwap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Skill<span>Swap</span></h2>
+            <a href="dashboard.html" class="login-btn">Dashboard</a>
+        </nav>
+    </header>
+
+    <section class="contact-page">
+    <h2>Contact Us</h2>
+
+    <p>
+        Have a question or suggestion?
+        We would love to hear from you.
+    </p>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="contactName"
+            placeholder="Enter your full name"
+            required
+        >
+
+        <input
+            type="email"
+            id="contactEmail"
+            placeholder="Enter your email"
+            required
+        >
+
+        <textarea
+            id="contactMessage"
+            placeholder="Write your message here"
+            rows="5"
+            required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <p>
+        Thank you for being part of the SkillSwap community!
+    </p>
+</section>
+
+    <footer>
+        <h2>SkillSwap</h2>
+        <p>Learn Together. Grow Together.</p>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
